@@ -1,0 +1,20 @@
+NEXORA v2 — MISE A JOUR MOBILE (Android)
+==========================================
+Ce dossier "www" remplace le dossier "www" de votre projet nexora-mobile-android.
+
+1. Dans nexora-mobile-android, renommez "www" en "www-ancien" et copiez ce "www" a la place.
+2. Lancez :   npm install   (si besoin)   puis   npx cap sync android
+3. Reconstruisez l'APK comme d'habitude (votre procedure GitHub Actions / Android Studio).
+
+DONNEES : elles restent sur le telephone (base locale IndexedDB). La base passe en version 3
+(3 nouveaux magasins) : vos projets existants sont conserves.
+Avant de mettre a jour, faites une sauvegarde : Parametres > Generer ma sauvegarde.
+
+NOUVEAUTES (memes calculs que sur PC) : business plan, caisse, credits & dettes + WhatsApp,
+prevision de rupture, score de sante, briefing, saisie rapide, inventaire.
+
+DIFFERENCES AVEC LE PC
+- Le business plan s'affiche en apercu plein ecran. Pour un PDF, ouvrez le meme plan sur le PC.
+- Excel : le texte CSV se copie/colle (pas de telechargement direct dans l'application).
+- Restauration : elle AJOUTE ce qui manque, sans rien ecraser.
+- "Mon PC NEXORA" (facultatif) : importer vos projets du PC, et activer l'IA redigee.
