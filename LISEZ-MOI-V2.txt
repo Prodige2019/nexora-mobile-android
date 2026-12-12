@@ -1,0 +1,12 @@
+NEXORA mobile v2 — depot complet pret a pousser sur GitHub
+==========================================================
+1. Remplacez TOUT le contenu de votre depot GitHub par le contenu de ce dossier (commit + push).
+2. GitHub > onglet Actions > "Build APK" > Run workflow (compter 4 a 6 minutes).
+3. Recuperez NEXORA.apk dans "Releases" (colonne de droite du depot) ou dans Artifacts.
+
+INSTALLATION SUR LE TELEPHONE
+- Avant tout : dans l'ancienne appli, Parametres > Generer ma sauvegarde (copiez le texte).
+- Installez NEXORA.apk (autoriser les sources inconnues).
+- Si Android refuse ("conflit avec un package existant") : desinstallez l'ancienne appli,
+  installez la nouvelle, puis Parametres > Restaurer avec votre sauvegarde.
+  (Les donnees sont stockees sur le telephone : la desinstallation les efface.)
